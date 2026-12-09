@@ -470,13 +470,60 @@ u.used4{text-decoration:none;box-shadow:inset 0 -3px 0 #2457c5;font-weight:650}
 .hblabels{font-size:12px;color:#5a6476}
 .labexplain{margin-top:8px;background:#fff;border-radius:14px;padding:8px 12px;font-size:13.5px}.labexplain summary{cursor:pointer;font-weight:800}.labexplain ul{margin:4px 0;padding-left:18px}
 </style>
-</head>
+<style>
+.mytag{display:inline-block;font-size:13px;background:#6b42d9;color:#fff;border-radius:999px;padding:3px 10px;vertical-align:middle;margin-left:6px;font-family:var(--body)}
+.mygrid{grid-template-columns:minmax(300px,1fr) minmax(380px,1.45fr) minmax(250px,.8fr)}
+.mymini{font-size:13px;color:#52627b}
+.mycards{display:flex;flex-wrap:wrap;gap:7px}
+.mycards button{border:1.5px solid #c9d6ea;background:#fff;border-radius:12px;padding:8px 12px;font-weight:700;font-size:15px;color:#1c2333;cursor:pointer}
+.mycards button.on{background:#2f6fe0;border-color:#2f6fe0;color:#fff}
+.mycards button.ex{border-style:dashed}
+.myadd{display:flex;gap:6px}.myadd input{flex:1;padding:9px 11px;border:1px solid #d6dce7;border-radius:11px;font-size:14px}
+.mypick{min-height:44px;background:#fff;border-radius:12px;padding:10px 12px;font-weight:700;color:#1d4596;font-size:15px}
+.mypick .ph{color:#8b94a5;font-weight:500}
+.btn-dark:disabled{opacity:.45;cursor:not-allowed}
+.myhead{display:flex;justify-content:space-between;align-items:center;font-size:14px;margin-top:4px}
+.mysents{margin:0;padding-left:22px;max-height:210px;overflow:auto;font-size:14px}
+.mysents li{padding:4px 0;border-bottom:1px dashed #c9d6ea;display:flex;justify-content:space-between;gap:8px}
+.mysents li.new{color:#b45309;font-weight:700}
+.mysents button{border:none;background:none;color:#8b94a5;cursor:pointer;font-size:15px}
+.myacts{display:flex;gap:6px;flex-wrap:wrap}
+.mymapwrap{background:#f7f9fc;border-radius:16px}
+#myMap{width:100%;height:auto;display:block}
+#myMap .nd{cursor:pointer}
+.mylegend{display:flex;gap:12px;flex-wrap:wrap;font-size:12.5px;color:#52627b}
+.mylegend i{display:inline-block;width:18px;height:8px;border-radius:4px;margin-right:4px;vertical-align:middle}
+.lg1{background:#2f6fe0}.lg2{background:#b9cdf3}.lg3{background:#f0912b}.lg4{background:#dfe4ec}
+.myrank{display:flex;flex-direction:column;gap:6px;margin-top:4px}
+.myrank .r{display:grid;grid-template-columns:22px 70px 1fr 48px;gap:6px;align-items:center;font-size:14px}
+.myrank .bar{height:10px;background:#fff;border-radius:6px;overflow:hidden}.myrank .bar i{display:block;height:100%;background:#2f6fe0}
+.myrank .why{grid-column:2/5;font-size:12px;color:#52627b;margin-top:-3px}
+.mythink{background:#fff;border-radius:14px;padding:10px 12px;font-size:13.5px}.mythink ul{margin:6px 0 0;padding-left:18px}
+.mytabs{display:flex;gap:6px}.mytabs button{flex:1;border:none;border-radius:12px;padding:10px 6px;font-weight:800;font-size:15px;background:#fff;color:#1d4596;cursor:pointer}.mytabs button.on{background:#1c2333;color:#fff}
+.mystep{font-weight:800;font-size:14px;color:#1d4596;margin-top:4px}
+.myframes{display:flex;flex-direction:column;gap:6px}.myframes button{text-align:left;border:1.5px solid #c9d6ea;background:#fff;border-radius:12px;padding:9px 12px;font-size:14.5px;font-weight:600;color:#1c2333;cursor:pointer}.myframes button.on{border-color:#2f6fe0;box-shadow:0 0 0 3px rgba(47,111,224,.18)}.myframes .bl{display:inline-block;min-width:34px;border-bottom:2px solid #9db8ee;margin:0 2px}
+.mystrip{background:#fff;border-radius:16px;padding:16px 12px;font-size:19px;font-weight:800;line-height:2.3;text-align:center;color:#1c2333}
+.mystrip .slot{display:inline-block;min-width:78px;padding:2px 12px;margin:0 3px;border-radius:12px;border:2.5px dashed #9db8ee;color:#8b94a5;cursor:pointer;line-height:1.6}
+.mystrip .slot.fill{border:2.5px solid #2f6fe0;background:#e8f0fe;color:#1d4596}
+.mystrip .slot.act{border-color:#f0912b;background:#fff4e6;animation:myblink 1.2s infinite}
+@keyframes myblink{50%{box-shadow:0 0 0 5px rgba(240,145,43,.25)}}
+.mystrip .fx{color:#6b42d9}
+.mychoices{display:flex;gap:8px;justify-content:center;flex-wrap:wrap}.mychoices button{border:none;background:#2f6fe0;color:#fff;border-radius:12px;padding:10px 18px;font-size:17px;font-weight:800;cursor:pointer}.mychoices button.cu{background:#fff;color:#1d4596;border:2px dashed #2f6fe0;position:relative}.mychoices .rm{margin-left:8px;color:#8b94a5;font-size:15px}.mychoices button.add{background:#fff;color:#2f6fe0;border:2px dashed #9db8ee}.mytype{display:flex;gap:6px;width:100%}.mytype input{flex:1;min-width:0;padding:10px 12px;border:2px solid #2f6fe0;border-radius:12px;font-size:16px;font-weight:700}.mytype button{background:#2f6fe0;color:#fff;border:none;border-radius:12px;padding:10px 14px;font-weight:800}.mytype .no{background:#fff;color:#52627b;border:1px solid #d4deea}
+.mychoices .lab{width:100%;text-align:center;font-size:13px;color:#52627b}
+.myacts .mymini{align-self:center}
+@media(max-width:1100px){.mygrid{grid-template-columns:1fr}}
+
+/* v8: 태블릿 세로 화면에서 오른쪽 칸 카드가 화면 너비를 모두 쓰도록 */
+@media(max-width:900px){.grid>.col:nth-child(3){align-items:stretch}.grid>.col:nth-child(3)>*{width:auto;max-width:100%;align-self:stretch;flex:none}.grid>.col:nth-child(3) .notchwrap>.card{flex:none}}
+
+#home,#warmup{min-height:calc(100vh - 24px)!important}
+</style></head>
 <body>
 <section id="home" aria-labelledby="homeTitle">
  <div class="home-shell">
   <h1 id="homeTitle">AI 의미 탐구 연구소</h1>
   <div class="home-cards">
-   <button class="home-card c3" id="go3"><span class="lv">1</span><h2>낱말 의미 지도 연구실</h2><p>낱말과 낱말 사이의 관계를 숫자로 탐구해요.</p><ul><li>임베딩 실험실</li><li>의미 지도 탐험</li><li>교과서 낱말 비교</li></ul><span class="go2">들어가기 →</span></button>
+   <button class="home-card c3" id="go3"><span class="lv">1</span><h2>낱말 의미 지도 연구실</h2><p>낱말과 낱말 사이의 관계를 숫자로 탐구해요.</p><ul><li>임베딩 실험실</li><li>의미 지도 탐험</li><li>교과서 낱말 비교</li><li>나만의 의미 지도</li></ul><span class="go2">들어가기 →</span></button>
    <button class="home-card c4" id="go4"><span class="lv">2</span><h2>글의 중심 내용 연구실</h2><p>사람과 AI가 글의 중심 내용을 찾는 방법을 비교해요.</p><ul><li>01 중심 낱말 찾기</li><li>02 중심 문장 찾기</li><li>03 글의 중심 내용 파악하기</li></ul><span class="go2">들어가기 →</span></button>
   </div>
  </div>
@@ -498,7 +545,7 @@ u.used4{text-decoration:none;box-shadow:inset 0 -3px 0 #2457c5;font-weight:650}
     <svg width="46" height="46" viewBox="0 0 46 46" aria-hidden="true"><rect x="3" y="6" width="40" height="34" rx="12" fill="#dcebfb"/><path d="M12 30V15c4-1.6 7-1.2 11 1 4-2.2 7-2.6 11-1v15c-4-1.6-7-1.2-11 1-4-2.2-7-2.6-11-1z" fill="#fff" stroke="#2457c5" stroke-width="2.2" stroke-linejoin="round"/><path d="M23 16v15" stroke="#2457c5" stroke-width="2"/><circle cx="35" cy="10" r="5" fill="#f0912b"/><circle cx="9" cy="37" r="3.5" fill="#6b42d9"/></svg>
     <div><h1><b>AI</b> 의미 지도 연구실</h1></div>
   </div>
-  <nav class="tabs"><button class="tab on" data-tab="0"><span class="n">01</span>임베딩 실험실</button><button class="tab" data-tab="1"><span class="n">02</span>의미 지도 탐험</button><button class="tab" data-tab="2"><span class="n">03</span>교과서 낱말 비교</button></nav>
+  <nav class="tabs"><button class="tab on" data-tab="0"><span class="n">01</span>임베딩 실험실</button><button class="tab" data-tab="1"><span class="n">02</span>의미 지도 탐험</button><button class="tab" data-tab="2"><span class="n">03</span>교과서 낱말 비교</button><button class="tab" data-tab="3"><span class="n">04</span>나만의 의미 지도</button></nav>
   <div class="top-right">
     <span class="src" id="srcInfo"></span><button class="pill" id="btnIntro">시작 활동</button>
     <button class="pill" id="btnHelp"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.7.3-1 .9-1 1.6v.6"/><circle cx="12" cy="17.3" r=".6" fill="currentColor"/></svg><span>사용 방법</span></button>
@@ -511,8 +558,8 @@ u.used4{text-decoration:none;box-shadow:inset 0 -3px 0 #2457c5;font-weight:650}
 <section class="view labview on" id="view0">
 <div class="labheading"><div><h2>01. 임베딩 실험실</h2><p>AI는 낱말을 어떻게 숫자로 표현할까?</p></div><button class="labsecondary" id="labNext">의미 지도 탐험 →</button></div>
 <div class="labgrid v4lab"><div class="card blue"><h2><span class="no">1</span> 문장을 하나씩 읽혀요</h2><select class="sel" id="labPreset" aria-label="실험 주제"><option value="pet">강아지와 고양이</option><option value="idea">주장과 의견</option><option value="inquiry">탐구와 실험</option><option value="debate">찬성과 반대</option></select><div id="labPredict" class="labpredict"></div><div id="labRows" class="labrows"></div><div class="labactions"><button id="labClear" class="labsecondary">처음부터 다시</button></div><div class="labnote" id="labProgress" aria-live="polite"></div></div>
-<div class="card white"><h2><span class="no">2</span> 낱말을 숫자로 바꾸는 AI</h2><div class="labflow"><span>문장</span> → <span>함께 나온 낱말</span> → <span>숫자 벡터</span></div><div class="labnote" id="labCurrent">첫 번째 문장을 눌러 보세요.</div><div id="labTable" class="v4table"></div><div id="labVectors"></div><div class="labmini">숫자 = 같은 문장에 함께 나온 횟수 · <b>노란 칸</b> = 방금 바뀐 칸 · 이 숫자 목록을 <b>벡터</b>라고 해요.</div></div>
-<div class="card mint"><h2><span class="no">3</span> 숫자 패턴 비교하기</h2><div class="row" id="labLegend"></div><div id="labGraph" class="v4graph"></div><div id="labExplain" class="labnote"></div><div class="labmini" id="labPair"></div><div class="labscore" id="labScore" aria-live="polite"></div><div class="v4meter"><i id="labMeter"></i></div><div id="labScoreNote" class="labnote"></div><div class="labmini">유사도: 숫자 패턴이 비슷한 정도(100점에 가까울수록 비슷). 뜻이 같은 정도는 아니에요.</div><details class="labexplain"><summary>쉽게 알아보기</summary><ul><li><b>벡터</b>: 낱말의 특징을 나타낸 숫자 목록</li><li><b>임베딩</b>: 낱말의 특징을 컴퓨터가 비교할 수 있도록 숫자로 나타내는 방법</li><li><b>유사도</b>: 두 숫자 패턴이 얼마나 비슷한지 나타낸 값</li></ul><p>한 문장에 함께 나오지 않아도 비슷한 낱말과 쓰이면 유사도가 높아요. 예: ‘강아지’와 ‘고양이’는 둘 다 ‘공원’, ‘사료’와 쓰여요.</p><p>01은 예시 문장, 02·03은 국어 교과서 문장을 써요. 다른 AI는 더 많은 글과 더 복잡한 방법을 쓰기도 해요.</p></details></div></div></section>
+<div class="card white"><h2><span class="no">2</span> 낱말을 숫자로 바꾸는 AI</h2><div class="labflow"><span>문장</span> → <span>함께 나온 낱말</span> → <span>숫자표</span></div><div class="labnote" id="labCurrent">첫 번째 문장을 눌러 보세요.</div><div id="labTable" class="v4table"></div><div id="labVectors"></div><div class="labmini">숫자 = 같은 문장에 함께 나온 횟수 · <b>노란 칸</b> = 방금 바뀐 칸 · 이 숫자 목록이 낱말의 <b>숫자표</b>예요.</div></div>
+<div class="card mint"><h2><span class="no">3</span> 숫자 패턴 비교하기</h2><div class="row" id="labLegend"></div><div id="labGraph" class="v4graph"></div><div id="labExplain" class="labnote"></div><div class="labmini" id="labPair"></div><div class="labscore" id="labScore" aria-live="polite"></div><div class="v4meter"><i id="labMeter"></i></div><div id="labScoreNote" class="labnote"></div><div class="labmini">유사도: 숫자 패턴이 비슷한 정도(100점에 가까울수록 비슷). 뜻이 같은 정도는 아니에요.</div><details class="labexplain"><summary>쉽게 알아보기</summary><ul><li><b>숫자표</b>: 낱말과 함께 나온 낱말의 횟수를 적은 숫자 목록</li><li><b>임베딩</b>: 컴퓨터가 낱말을 비교할 수 있도록 숫자표로 바꾸는 방법</li><li><b>유사도</b>: 두 낱말의 숫자표가 얼마나 비슷한지 나타낸 값</li></ul><p>한 문장에 함께 나오지 않아도 비슷한 낱말과 쓰이면 유사도가 높아요. 예: ‘강아지’와 ‘고양이’는 둘 다 ‘공원’, ‘사료’와 쓰여요.</p><p>01은 예시 문장, 02·03은 국어 교과서 문장을 써요. 다른 AI는 더 많은 글과 더 복잡한 방법을 쓰기도 해요.</p></details></div></div></section>
 
 <!-- ============ 01 ============ -->
 <section class="view grid" id="view1">
@@ -630,6 +677,39 @@ u.used4{text-decoration:none;box-shadow:inset 0 -3px 0 #2457c5;font-weight:650}
     </div>
   </div>
 </section>
+
+<!-- ============ 04 나만의 의미 지도 ============ -->
+<section class="view labview" id="view3">
+<div class="labheading"><div><h2>04. 나만의 의미 지도 <span class="mytag">심화</span></h2><p>문장 틀의 빈칸을 채워 문장을 넣으면, AI가 낱말 사이의 관계를 찾아요.</p></div></div>
+<div class="labgrid mygrid">
+ <div class="card blue">
+  <h2><span class="no">1</span> 문장 틀로 문장 만들기</h2>
+  <div class="mytabs" id="myTabs"></div>
+  <div class="mystep">① 문장 틀을 골라요</div>
+  <div class="myframes" id="myFrames"></div>
+  <div class="mystep">② 빈칸을 채워요</div>
+  <div class="mystrip" id="myStrip"></div>
+  <div class="mychoices" id="myChoices"></div>
+  <button class="btn-dark" id="myPut">문장 넣기</button>
+  <div class="myhead"><b>내가 만든 문장</b><span id="myCount"></span></div>
+  <ol class="mysents" id="mySents"></ol>
+  <div class="myacts"><span class="mymini">교사용</span><button class="labsecondary" id="myDemo">예시 문장 넣기</button><button class="labsecondary" id="myClear">모두 지우기</button></div>
+ </div>
+ <div class="card white">
+  <h2><span class="no">2</span> 나만의 의미 지도</h2>
+  <div class="mymini">선이 굵을수록 두 낱말의 <b>유사도</b>가 높아요. 낱말을 누르면 오른쪽에서 순위를 볼 수 있어요.</div>
+  <div class="mymapwrap"><svg id="myMap" viewBox="0 0 600 520" role="img" aria-label="나만의 의미 지도"></svg></div>
+  <div class="mylegend"><span><i class="lg1"></i>유사도 높음</span><span><i class="lg2"></i>유사도 낮음</span><span><i class="lg3"></i>방금 넣은 문장의 낱말</span><span><i class="lg4"></i>아직 안 쓴 낱말</span></div>
+ </div>
+ <div class="card mint">
+  <h2><span class="no">3</span> 유사도 순위</h2>
+  <div id="myRank"></div>
+  <div class="mythink"><b>생각해 봐요</b><ul><li>한 문장에 함께 넣지 않았는데도 가까워진 낱말이 있나요? 왜 그럴까요?</li><li>다른 모둠의 지도와 비교해 보세요. 같은 낱말인데 왜 연결이 다를까요?</li></ul></div>
+  <div class="mymini">AI는 내가 넣은 문장(데이터)만 보고 관계를 찾아요. 문장이 달라지면 지도도 달라져요.</div>
+ </div>
+</div>
+</section>
+
 
 </div>
 
@@ -771,7 +851,7 @@ function toast(m){const t=$('#toast');t.textContent=m;t.classList.add('on');clea
 const ARROW='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round"><path d="M7 17 17 7M9 7h8v8"/></svg>';
 
 /* ---------- 상태 ---------- */
-function defState(){return {tab:'0',labPreset:'pet',labStep:0,sel1:['주장','근거','이유'],center1:'주장',rel1:10,unit1:-1,info1:'rank',pairA:'주장',pairB:'근거',bar2:'all',ctx2:'both',mode1:'radial',cut1:0,scope1:false,history1:['주장']};}
+function defState(){return {my:{theme:'class',frame:0,fill:[],act:0,sents:[],focus:''},tab:'0',labPreset:'pet',labStep:0,sel1:['주장','근거','이유'],center1:'주장',rel1:10,unit1:-1,info1:'rank',pairA:'주장',pairB:'근거',bar2:'all',ctx2:'both',mode1:'radial',cut1:0,scope1:false,history1:['주장']};}
 let S=defState();
 try{const o=JSON.parse(localStorage.getItem(STORE)||'null'); if(o) S=Object.assign(defState(),o);}catch(e){}
 function save(){try{localStorage.setItem(STORE,JSON.stringify(S));}catch(e){}}
@@ -834,7 +914,7 @@ class RadialMap{
     const labels=[];
     [...P].sort((a,b)=>(b.center?2:b.sel?1:0)-(a.center?2:a.sel?1:0)).forEach(p=>{
       const big=p.center||p.sel; const f=p.center?18:big?16:14.5; const w=tw(p.w,f,big)+(big?24:8), hh=f+(big?14:6), g=big?11:8;
-      const C=[[g,-hh/2],[-g-w,-hh/2],[-w/2,-hh-g],[-w/2,g],[g-2,-hh-2],[-w-g+2,-hh-2],[g-2,2],[-w-g+2,2]];
+      const C=[];(p.center?[g]:[g,g+14,g+30,g+48]).forEach(G=>C.push([G,-hh/2],[-G-w,-hh/2],[-w/2,-hh-G],[-w/2,G],[G-2,-hh-2],[-w-G+2,-hh-2],[G-2,2],[-w-G+2,2]));{const [cx0,cy0]=this.toS(0,0);let a=Math.atan2(p.sy-cy0,p.sx-cx0);if(!p.center)for(let dd=18;dd<=110;dd+=12)for(const da of [0,.35,-.35,.7,-.7]){const ax=Math.cos(a+da)*dd,ay=Math.sin(a+da)*dd;C.push([ax-w/2+ax/Math.max(1,dd)*w/2,ay-hh/2+ay/Math.max(1,dd)*hh/2]);}}
       let best=null,bs=1e9; C.forEach(([dx,dy],i)=>{const r={x:p.sx+dx,y:p.sy+dy,w,h:hh};let sc=i*.5+Math.max(0,-r.x,r.x+r.w-W)*50+Math.max(0,-r.y,r.y+r.h-H)*50;placed.forEach(q=>sc+=ov(r,q));if(sc<bs){bs=sc;best=r;}});
       placed.push(best);labels.push({p,r:best,f,big});});
     // 눈금은 낱말의 점과 라벨을 피할 수 있는 원 둘레 위치에만 표시한다.
@@ -926,7 +1006,7 @@ function renderInfo1(){
   const sum=new Float32Array(M.D); rows.forEach(w=>{const v=M.vec.get(w);for(let i=0;i<M.D;i++)sum[i]+=v[i];});
   const top=[...sum.keys()].sort((a,b)=>sum[b]-sum[a]).slice(0,5).filter(i=>sum[i]>0);
   const v=M.vec.get(c); const nz=[...v.keys()].filter(i=>v[i]>0).sort((a,b)=>v[b]-v[a]);
-  $('#vec1').innerHTML=`<div class="small" style="margin-bottom:8px;color:#2a4a8a">같은 문장에 <b>함께 나온 낱말</b>과 <b>횟수</b>를 적은 표예요. 이 숫자들을 모은 것이 낱말의 숫자표(벡터)예요. 100개 이상 문장에 나온 낱말은 주변 낱말 칸에서 제외했어요. 칸은 모두 ${M.D.toLocaleString()}개인데, 많이 나온 칸만 보여 줘요.</div>
+  $('#vec1').innerHTML=`<div class="small" style="margin-bottom:8px;color:#2a4a8a">같은 문장에 <b>함께 나온 낱말</b>과 <b>횟수</b>를 적은 표예요. 이 숫자들을 모은 것이 낱말의 숫자표예요. 100개 이상 문장에 나온 낱말은 주변 낱말 칸에서 제외했어요. 칸은 모두 ${M.D.toLocaleString()}개인데, 많이 나온 칸만 보여 줘요.</div>
     <div class="tblwrap"><table class="t"><tr><th>낱말</th>${top.map(i=>`<th>${esc(M.dims[i])}</th>`).join('')}</tr>${rows.map(w=>{const x=M.vec.get(w);return `<tr><td class="${w===c?'center':''}">${esc(w)}</td>${top.map(i=>`<td class="num${x[i]?'':' zero'}">${x[i]}</td>`).join('')}</tr>`;}).join('')}</table></div>
     <div class="vecline"><b>${esc(c)}</b> → [${top.map(i=>v[i]).join(', ')}, …]</div>
     <details class="fold"><summary>‘${esc(c)}’의 숫자표에서 0이 아닌 칸 모두 보기 (${nz.length}개)</summary><div class="in"><div class="chips">${nz.map(i=>`<span class="chip">${esc(M.dims[i])} <b>${v[i]}</b></span>`).join('')}</div></div></details>`;
@@ -1051,7 +1131,7 @@ function stamp(){const d=new Date(),p=n=>String(n).padStart(2,'0');return `${d.g
 function download(n,t){const b=new Blob(['﻿'+t],{type:'text/plain;charset=utf-8'});const a=document.createElement('a');a.href=URL.createObjectURL(b);a.download=n;document.body.appendChild(a);a.click();setTimeout(()=>{URL.revokeObjectURL(a.href);a.remove();},500);}
 function report(){
   const L=[],c=center();
-  L.push('AI 의미 지도 연구실 — 탐구 결과',`저장한 때: ${new Date().toLocaleString('ko-KR')}`,`학습 데이터: 국어 6-1, 6-2 교과서 문장 ${DATA.lines.length}개`,'※ 유사도 점수는 교과서 문장에서 비슷하게 쓰인 정도예요. 맞힐 확률이나 뜻이 같은 정도가 아니에요.',`문맥 전처리: 100개 이상 문장에 등장하는 낱말 ${M.excluded.length}개를 주변 낱말 벡터에서 제외 (검색 대상은 유지).`,'');
+  L.push('AI 의미 지도 연구실 — 탐구 결과',`저장한 때: ${new Date().toLocaleString('ko-KR')}`,`학습 데이터: 국어 6-1, 6-2 교과서 문장 ${DATA.lines.length}개`,'※ 유사도 점수는 교과서 문장에서 비슷하게 쓰인 정도예요. 맞힐 확률이나 뜻이 같은 정도가 아니에요.',`문맥 전처리: 100개 이상 문장에 등장하는 낱말 ${M.excluded.length}개를 주변 낱말 칸에서 제외 (검색 대상은 유지).`,'');
   L.push('[02 의미 지도 탐험]');
   if(c){L.push(`중심 낱말: ${c}`,'가까운 낱말 순위: '+mapNeighbors(c).map(([w,s],i)=>`${i+1}.${w}(${fs(s)}점)`).join('  '));}
   const ws=S.sel1.filter(has);
@@ -1067,9 +1147,9 @@ function openSave(){const r=report();openModal('결과 저장',`<p class="small"
   [btn('복사하기','btn-g',async()=>{try{await navigator.clipboard.writeText(r);toast('복사했어요');}catch(e){const ta=document.createElement('textarea');ta.value=r;document.body.appendChild(ta);ta.select();try{document.execCommand('copy');toast('복사했어요');}catch(_){toast('복사하지 못했어요');}ta.remove();}}),
    btn('파일로 저장','btn-k',()=>download(`의미지도연구실_탐구결과_${stamp()}.txt`,r))]);}
 function openHelp(){openModal('사용 방법',`<div class="howto">
-  <h4>01 임베딩 실험실</h4><ol><li>비교할 낱말 쌍을 고르고 문장을 차례로 눌러요.</li><li>함께 나온 낱말의 횟수가 숫자표와 벡터로 바뀌는 모습을 확인해요.</li><li>숫자 패턴과 유사도 점수의 변화를 비교해요.</li></ol><h4>02 의미 지도 탐험</h4><ol><li>왼쪽에서 낱말을 체크하거나 추천 낱말 모음을 골라요. 지도에 바로 반영돼요.</li><li>가운데 낱말이 <b>중심 낱말</b>이에요. 가운데에 가까울수록 교과서에서 비슷하게 쓰인 낱말이에요.</li><li>점이 놓인 방향이나 바깥 점끼리의 거리는 아무 뜻이 없어요.</li><li>오른쪽 <b>가까운 낱말 순위</b>에서 낱말을 누르면 03에서 교과서 문장을 볼 수 있어요.</li><li>점을 누르면 중심 변경, 선택 추가, 비교, 교과서 문장 보기 메뉴가 나와요. 이전 버튼으로 탐험 경로를 되돌아갈 수 있어요. ＋/− 로 크게·작게 볼 수 있어요.</li><li>낱말 관계 지도는 고른 낱말끼리의 유사도를 계산해 근사적으로 배치해요. 선의 굵기는 점수를 나타내요. 최소 점수로 선을 조절하고 PNG로 저장할 수 있어요.</li></ol>
-  <h4>03 교과서 낱말 비교</h4><ol><li>점수가 높을지 낮을지 먼저 예상해요.</li><li>두 낱말을 고르거나 <b>추천 비교 낱말</b>을 눌러요.</li><li>막대그래프에서 <b>★ 두 낱말 모두와 함께 나온 낱말</b>을 찾아요.</li><li>아래 <b>교과서 속 문장</b>을 읽고 점수가 그렇게 나온 까닭을 찾아요.</li><li>점수 카드의 ↗ 버튼을 누르면 계산 과정을 볼 수 있어요.</li></ol>
-  <h4>알아 두기</h4><ol><li>의미 지도 탐험과 교과서 낱말 비교는 <b>국어 6-1, 6-2 교과서 문장 ${DATA.lines.length.toLocaleString()}개</b>로만 계산해요. 문장에서 조사·어미를 떼고 낱말만 뽑아 썼어요. 임베딩 실험실은 별도의 교육용 예시 문장을 사용해요.</li><li>학습 문장에서 두 번 이상 나온 낱말만 비교할 수 있어요. 0점과 계산 불가는 달라요.</li><li>문맥 벡터를 만들 때 100개 이상 문장에 등장한 낱말 ${M.excluded.length}개를 주변 낱말에서 제외했어요. 검색과 원문 보기에서는 유지해요. 제외한 낱말: ${M.excluded.map(([w,n])=>`${esc(w)}(${n}문장)`).join(', ')}.</li><li>점수는 맞힐 확률이 아니고, 뜻이 같은 정도도 아니에요.</li><li>교과서 원문이 포함되어 있으므로 수업 외 공개 배포 전 저작권 이용 범위를 확인해 주세요.</li><li>인터넷으로 정보를 보내지 않고, 모든 계산을 이 화면 안에서 해요.</li></ol></div>`,[btn('닫기','btn-k',closeModal)]);}
+  <h4>01 임베딩 실험실</h4><ol><li>비교할 낱말 쌍을 고르고 문장을 차례로 눌러요.</li><li>함께 나온 낱말의 횟수가 숫자표로 바뀌는 모습을 확인해요.</li><li>숫자 패턴과 유사도 점수의 변화를 비교해요.</li></ol><h4>02 의미 지도 탐험</h4><ol><li>왼쪽에서 낱말을 체크하거나 추천 낱말 모음을 골라요. 지도에 바로 반영돼요.</li><li>가운데 낱말이 <b>중심 낱말</b>이에요. 가운데에 가까울수록 교과서에서 비슷하게 쓰인 낱말이에요.</li><li>점이 놓인 방향이나 바깥 점끼리의 거리는 아무 뜻이 없어요.</li><li>오른쪽 <b>가까운 낱말 순위</b>에서 낱말을 누르면 03에서 교과서 문장을 볼 수 있어요.</li><li>점을 누르면 중심 변경, 선택 추가, 비교, 교과서 문장 보기 메뉴가 나와요. 이전 버튼으로 탐험 경로를 되돌아갈 수 있어요. ＋/− 로 크게·작게 볼 수 있어요.</li><li>낱말 관계 지도는 고른 낱말끼리의 유사도를 계산해 근사적으로 배치해요. 선의 굵기는 점수를 나타내요. 최소 점수로 선을 조절하고 PNG로 저장할 수 있어요.</li></ol>
+  <h4>04 나만의 의미 지도 (심화)</h4><ol><li>주제를 고르고 문장 틀을 하나 골라요.</li><li>빈칸을 누르고 아래 낱말 카드 중 하나를 골라 채워요.</li><li><b>문장 넣기</b>를 누를 때마다 지도에 선이 생기거나 굵어져요.</li><li>지도에서 낱말을 누르면 그 낱말과 유사도가 높은 낱말 순위를 볼 수 있어요.</li><li>다른 모둠의 지도와 비교하며 왜 다른지 이야기해요.</li></ol><h4>03 교과서 낱말 비교</h4><ol><li>점수가 높을지 낮을지 먼저 예상해요.</li><li>두 낱말을 고르거나 <b>추천 비교 낱말</b>을 눌러요.</li><li>막대그래프에서 <b>★ 두 낱말 모두와 함께 나온 낱말</b>을 찾아요.</li><li>아래 <b>교과서 속 문장</b>을 읽고 점수가 그렇게 나온 까닭을 찾아요.</li><li>점수 카드의 ↗ 버튼을 누르면 계산 과정을 볼 수 있어요.</li></ol>
+  <h4>알아 두기</h4><ol><li>의미 지도 탐험과 교과서 낱말 비교는 <b>국어 6-1, 6-2 교과서 문장 ${DATA.lines.length.toLocaleString()}개</b>로만 계산해요. 문장에서 조사·어미를 떼고 낱말만 뽑아 썼어요. 임베딩 실험실은 별도의 교육용 예시 문장을 사용해요.</li><li>학습 문장에서 두 번 이상 나온 낱말만 비교할 수 있어요. 0점과 계산 불가는 달라요.</li><li>낱말 숫자표를 만들 때 100개 이상 문장에 등장한 낱말 ${M.excluded.length}개를 주변 낱말에서 제외했어요. 검색과 원문 보기에서는 유지해요. 제외한 낱말: ${M.excluded.map(([w,n])=>`${esc(w)}(${n}문장)`).join(', ')}.</li><li>점수는 맞힐 확률이 아니고, 뜻이 같은 정도도 아니에요.</li><li>교과서 원문이 포함되어 있으므로 수업 외 공개 배포 전 저작권 이용 범위를 확인해 주세요.</li><li>인터넷으로 정보를 보내지 않고, 모든 계산을 이 화면 안에서 해요.</li></ol></div>`,[btn('닫기','btn-k',closeModal)]);}
 
 
 /* ---------- 예시 데이터 실험: 교과서 데이터와 분리 ---------- */
@@ -1086,11 +1166,11 @@ function sampleLegend(m){return `<span class="dot" style="background:#7798d6"></
 function sampleNote(m){if(m.score==null)return '두 낱말의 주변 낱말이 모두 있어야 비교할 수 있어요.';if(m.score===0)return '함께 나온 공통 낱말이 없어요.';if(m.score>=.999999)return '두 숫자 패턴의 방향이 같아요. 뜻이 같다는 뜻은 아니에요.';if(m.score>=.7)return '숫자 패턴의 방향이 꽤 비슷해요.';return '숫자 패턴의 방향에 차이가 있어요.';}
 function paintScore(m,p){const el=$('#'+p+'Score');el.classList.toggle('na',m.score==null);el.textContent=m.score==null?'아직 비교할 수 없어요':fs(m.score)+'점';$('#'+p+'Meter').style.width=(m.score==null?0:m.score*100)+'%';$('#'+p+'ScoreNote').textContent=sampleNote(m);}
 function labModel(){const p=LABSETS[S.labPreset]||LABSETS.pet;return sampleModel(p.a,p.b,p.rows.slice(0,S.labStep));}
-function renderLab(){const p=LABSETS[S.labPreset]||LABSETS.pet,m=labModel(),n=m.n;$('#labPreset').value=S.labPreset;$('#labRows').innerHTML=p.rows.map((r,i)=>`<button class="v4sentence ${i<n?'read':''} ${i===n?'next':''}" data-lab="${i}" ${i!==n?'disabled':''}><span class="v4number">${i<n?'✓':i+1}</span><span>${esc(r[0])}</span><small>${i<n?'읽음':i===n?'누르기 →':'대기'}</small></button>`).join('');$('#labProgress').textContent=`읽힌 문장 ${n} / ${p.rows.length}개${n===p.rows.length?' · 실험 완료!':''}`;const last=n?p.rows[n-1]:null;$('#labCurrent').innerHTML=last?`<b>방금 읽힌 문장</b><br>${esc(last[0])}<div class="v4tokens">${last[1].split(' ').map(w=>`<span>${esc(w)}</span>`).join('')}</div>`:'첫 번째 문장을 눌러 보세요.';$('#labTable').innerHTML=sampleTable(m,last?last[1].split(' '):[]);$('#labVectors').innerHTML=m.items.length?[m.a,m.b].map((w,i)=>`<div class="v4vector v4word${i}"><b>${esc(w)}의 벡터</b><span>[ ${m.items.map(x=>x[1][i]).join(', ')} ]</span></div>`).join(''):'';$('#labLegend').innerHTML=sampleLegend(m);$('#labGraph').innerHTML=sampleGraph(m);$('#labExplain').textContent=`공통 주변 낱말 ${m.items.filter(x=>x[1][0]&&x[1][1]).length}개 · ★ 표시를 찾아보세요.`;$('#labPair').textContent=m.a+' ↔ '+m.b;paintScore(m,'lab');if(n===p.rows.length&&S.labPreset==='debate')$('#labScoreNote').textContent='찬성과 반대는 반대되는 뜻이지만 비슷한 문장에서 사용되어 높은 점수가 나왔어요.';if(n===p.rows.length&&S.labPreset==='inquiry')$('#labScoreNote').textContent='탐구와 실험은 관련이 있지만 같은 뜻은 아니에요. 공통 낱말도 있고 서로 다른 낱말도 있어요.';}
+function renderLab(){const p=LABSETS[S.labPreset]||LABSETS.pet,m=labModel(),n=m.n;$('#labPreset').value=S.labPreset;$('#labRows').innerHTML=p.rows.map((r,i)=>`<button class="v4sentence ${i<n?'read':''} ${i===n?'next':''}" data-lab="${i}" ${i!==n?'disabled':''}><span class="v4number">${i<n?'✓':i+1}</span><span>${esc(r[0])}</span><small>${i<n?'읽음':i===n?'누르기 →':'대기'}</small></button>`).join('');$('#labProgress').textContent=`읽힌 문장 ${n} / ${p.rows.length}개${n===p.rows.length?' · 실험 완료!':''}`;const last=n?p.rows[n-1]:null;$('#labCurrent').innerHTML=last?`<b>방금 읽힌 문장</b><br>${esc(last[0])}<div class="v4tokens">${last[1].split(' ').map(w=>`<span>${esc(w)}</span>`).join('')}</div>`:'첫 번째 문장을 눌러 보세요.';$('#labTable').innerHTML=sampleTable(m,last?last[1].split(' '):[]);$('#labVectors').innerHTML=m.items.length?[m.a,m.b].map((w,i)=>`<div class="v4vector v4word${i}"><b>${esc(w)}의 숫자표</b><span>[ ${m.items.map(x=>x[1][i]).join(', ')} ]</span></div>`).join(''):'';$('#labLegend').innerHTML=sampleLegend(m);$('#labGraph').innerHTML=sampleGraph(m);$('#labExplain').textContent=`공통 주변 낱말 ${m.items.filter(x=>x[1][0]&&x[1][1]).length}개 · ★ 표시를 찾아보세요.`;$('#labPair').textContent=m.a+' ↔ '+m.b;paintScore(m,'lab');if(n===p.rows.length&&S.labPreset==='debate')$('#labScoreNote').textContent='찬성과 반대는 반대되는 뜻이지만 비슷한 문장에서 사용되어 높은 점수가 나왔어요.';if(n===p.rows.length&&S.labPreset==='inquiry')$('#labScoreNote').textContent='탐구와 실험은 관련이 있지만 같은 뜻은 아니에요. 공통 낱말도 있고 서로 다른 낱말도 있어요.';}
 function initLab(){$('#labPreset').onchange=e=>{S.labPreset=e.target.value;S.labStep=0;save();renderLab();};$('#labRows').onclick=e=>{const b=e.target.closest('[data-lab]');if(!b||+b.dataset.lab!==S.labStep)return;S.labStep++;save();renderLab();};$('#labClear').onclick=()=>{S.labStep=0;save();renderLab();};$('#labNext').onclick=()=>setTab('1');}
 function labReport(){const m=labModel();return `${m.a} ↔ ${m.b}, 문장 ${m.n}개, 유사도 ${fs(m.score)}${m.score==null?'':'점'}`;}
 /* ---------- 탭 ---------- */
-function renderAll(){if(S.tab==='0')renderLab();else if(S.tab==='1')render1();else if(S.tab==='2')render2();}
+function renderAll(){if(S.tab==='0')renderLab();else if(S.tab==='1')render1();else if(S.tab==='2')render2();else if(S.tab==='3')renderMy();}
 function setTab(t){if(t!=='1')exitFull();S.tab=t;document.querySelectorAll('.tab').forEach(b=>b.classList.toggle('on',b.dataset.tab===t));document.querySelectorAll('.view').forEach(v=>v.classList.toggle('on',v.id==='view'+t));save();window.scrollTo(0,0);requestAnimationFrame(renderAll);}
 function init(){
   $('#srcInfo').textContent=`📚 국어 6-1, 6-2 교과서 문장 ${DATA.lines.length.toLocaleString()}개로 계산`;
@@ -1462,5 +1542,83 @@ function renderPred3(){const box=$('#labPredict');if(!box)return;const p=LABSETS
   $('#labRows').onclick=e=>{const b=e.target.closest('[data-lab]');if(!b||+b.dataset.lab!==S.labStep)return;const p=LABSETS[S.labPreset]||LABSETS.pet;S.labLog=S.labLog||{};if(S.labLogSet!==S.labPreset){S.labLogSet=S.labPreset;S.labLog={};}S.labLog[S.labStep]={b:labModel().score,a:sampleModel(p.a,p.b,p.rows.slice(0,S.labStep+1)).score};S.labStep++;save();renderLab();};})();
 
 </script>
+<script>
+/* ---------- 04 나만의 의미 지도 (심화): 문장 틀 ---------- */
+const MYTHEMES={
+ class:{name:'우리 반 생활',frames:[
+  {t:'{0:과/와} {1}에서 {2:을/를} 해요.',s:[['누구',['친구','짝꿍','선생님']],['어디',['운동장','교실','강당']],['놀이',['축구','피구','줄넘기']]]},
+  {t:'{0:과/와} {1}에서 {2:을/를} 먹어요.',s:[['누구',['친구','짝꿍','선생님']],['어디',['급식실','교실','운동장']],['음식',['급식','김치','떡볶이']]]},
+  {t:'{0:과/와} {1}에서 {2:을/를} 해요.',s:[['누구',['친구','짝꿍','선생님']],['어디',['교실','도서관','강당']],['무엇',['공부','숙제','독서']]]}],
+  demo:[[0,[0,0,0]],[0,[0,0,1]],[1,[1,0,1]],[1,[0,1,2]],[2,[2,1,2]],[2,[0,0,0]]]},
+ season:{name:'날씨와 계절',frames:[
+  {t:'{0}에는 날씨가 {1}.',fx:['날씨'],s:[['계절',['여름','겨울','봄']],['날씨',['더워요','추워요','따뜻해요']]]},
+  {t:'{0}에는 {1}에서 {2:을/를} 해요.',s:[['계절',['여름','겨울','봄']],['어디',['바다','눈밭','공원']],['놀이',['수영','눈싸움','소풍']]]},
+  {t:'{0} 오는 날에는 {1:을/를} 챙겨요.',s:[['날씨',['비','눈','소나기']],['물건',['우산','장화','장갑']]]}],
+  demo:[[0,[0,0]],[0,[1,1]],[1,[0,0,0]],[1,[1,1,1]],[1,[2,2,2]],[2,[0,0]]]},
+ word:{name:'우리말 지키기',frames:[
+  {t:'{0:이/가} {1}의 방언을 모아요.',fx:['방언'],s:[['누가',['조선어학회','할머니','우리 반']],['지역',['제주도','경상도','전라도']]]},
+  {t:'{0:을/를} {1}에 적어요.',s:[['말',['방언','표준어','낱말']],['책',['사전','말모이','공책']]]},
+  {t:'{0:이/가} 우리말을 {1}.',fx:['우리말'],s:[['누가',['조선어학회','할머니','우리 반']],['하기',['지켜요','써요','배워요']]]}],
+  demo:[[0,[0,0]],[0,[1,1]],[1,[0,0]],[1,[1,1]],[2,[1,1]],[2,[0,0]]]}
+};
+function myS(){let m=S.my;if(!m||typeof m!=='object'||!Array.isArray(m.fill))m=S.my={theme:'class',frame:0,fill:[],act:0,sents:[],focus:''};if(!MYTHEMES[m.theme])m.theme='class';if(!m.custom||typeof m.custom!=='object')m.custom={};if(!Array.isArray(m.sents)||m.sents.some(x=>!x||!x.ws))m.sents=[];const fr=MYTHEMES[m.theme].frames;if(!(m.frame>=0&&m.frame<fr.length))m.frame=0;return m;}
+function myWords(){const th=MYTHEMES[myS().theme],out=[];th.frames.forEach(f=>{(f.fx||[]).forEach(w=>{if(!out.includes(w))out.push(w);});f.s.forEach(([l,c])=>[...c,...myCustom(l)].forEach(w=>{if(!out.includes(w))out.push(w);}));});return out;}
+function myCustom(l){const m=S.my;return (m&&m.custom&&Array.isArray(m.custom[l]))?m.custom[l]:[];}
+function myText(f,fill){return f.t.replace(/\{(\d)(?::([^/}]+)\/([^}]+))?\}/g,(x,i,a,b)=>{const w=fill[+i];if(!w)return '○○';return a?w+josa(w,a,b):w;});}
+function myModel(){const m=myS(),ws=myWords(),vec=new Map(ws.map(w=>[w,new Map()])),freq=new Map(ws.map(w=>[w,0]));
+ m.sents.forEach(st=>{const u=[...new Set(st.ws)];u.forEach(a=>{if(!vec.has(a))return;freq.set(a,freq.get(a)+1);u.forEach(b=>{if(a!==b){const v=vec.get(a);v.set(b,(v.get(b)||0)+1);}});});});
+ const cos=(a,b)=>{const x=vec.get(a),y=vec.get(b);let d=0,na=0,nb=0;x.forEach((v,k)=>{na+=v*v;if(y.has(k))d+=v*y.get(k);});y.forEach(v=>nb+=v*v);return na&&nb?Math.min(1,d/Math.sqrt(na*nb)):0;};
+ const shared=(a,b)=>{const x=vec.get(a),y=vec.get(b);return [...x.keys()].filter(k=>y.has(k));};
+ return {ws,vec,freq,cos,shared};}
+function renderMy(){const m=myS(),th=MYTHEMES[m.theme],f=th.frames[m.frame],M=myModel(),ws=M.ws,last=m.sents.length?m.sents[m.sents.length-1].ws:[];
+ $('#myTabs').innerHTML=Object.entries(MYTHEMES).map(([k,t])=>`<button class="${k===m.theme?'on':''}" data-th="${k}">${esc(t.name)}</button>`).join('');
+ $('#myFrames').innerHTML=th.frames.map((fr,i)=>`<button class="${i===m.frame?'on':''}" data-fr="${i}">${esc(fr.t).replace(/\{(\d)(?::([^/}]+)\/([^}]+))?\}/g,(x,j,a,b)=>`<span class="bl"></span>${b||''}`)}</button>`).join('');
+ const segs=[];let last0=0;f.t.replace(/\{(\d)(?::([^/}]+)\/([^}]+))?\}/g,(x,i,a,b,off)=>{segs.push({t:f.t.slice(last0,off)});segs.push({i:+i,a,b});last0=off+x.length;return x;});segs.push({t:f.t.slice(last0)});
+ const fxRe=new RegExp('('+(f.fx||['\u0000']).map(w=>w.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')).join('|')+')','g');
+ $('#myStrip').innerHTML=segs.map(g=>{if(g.t!==undefined)return esc(g.t).replace(fxRe,'<span class="fx">$1</span>');const w=m.fill[g.i];const lab=f.s[g.i][0];return `<span class="slot ${w?'fill':''} ${m.act===g.i&&!w?'act':''} ${m.act===g.i&&w?'act':''}" data-sl="${g.i}">${w?esc(w):esc(lab)+'?'}</span>${w&&g.a?josa(w,g.a,g.b):(g.a?g.b:'')}`;}).join('');
+ const sl=f.s[m.act]||f.s[0];
+ $('#myChoices').innerHTML=`<div class="lab">‘${esc(sl[0])}’ 칸에 넣을 낱말을 골라요</div>`+sl[1].map(w=>`<button data-ch="${esc(w)}">${esc(w)}</button>`).join('')+myCustom(sl[0]).map(w=>`<button class="cu" data-ch="${esc(w)}">${esc(w)}<span class="rm" data-rm="${esc(w)}" title="지우기">×</span></button>`).join('')+(m.typing?`<div class="mytype"><input id="myIn" maxlength="8" placeholder="‘${esc(sl[0])}’에 넣을 낱말" autocomplete="off"><button id="myInOk">넣기</button><button id="myInNo" class="no">취소</button></div>`:`<button class="add" id="myAdd">+ 직접 쓰기</button>`);
+ if(m.typing)setTimeout(()=>{const i=$('#myIn');if(i)i.focus();},0);
+ const done=f.s.every((x,i)=>m.fill[i]);$('#myPut').disabled=!done;$('#myPut').textContent=done?'문장 넣기':'빈칸을 모두 채워요';
+ $('#myCount').textContent=`${m.sents.length}개`;
+ $('#mySents').innerHTML=m.sents.length?m.sents.map((st,i)=>`<li class="${i===m.sents.length-1?'new':''}"><span>${esc(st.text)}</span><button data-del="${i}" title="이 문장 지우기">×</button></li>`).join(''):'<li style="color:#8b94a5;border:none">아직 넣은 문장이 없어요.</li>';
+ /* 지도 */
+ const W=600,H=520,cx=W/2,cy=H/2,R=210,n=ws.length,pos={};ws.forEach((w,i)=>{const a=-Math.PI/2+i*2*Math.PI/n;pos[w]=[cx+R*Math.cos(a),cy+R*Math.sin(a)];});
+ let lines='';const pairs=[];for(let i=0;i<n;i++)for(let j=i+1;j<n;j++){const v=M.cos(ws[i],ws[j]);if(v>=0.15)pairs.push([ws[i],ws[j],v]);}
+ pairs.sort((a,b)=>a[2]-b[2]).forEach(([a,b,v])=>{const fo=m.focus&&(a===m.focus||b===m.focus),dim=m.focus&&!fo;const col=v>=.6?'#2f6fe0':'#9db8ee';lines+=`<line x1="${pos[a][0]}" y1="${pos[a][1]}" x2="${pos[b][0]}" y2="${pos[b][1]}" stroke="${col}" stroke-width="${(1.5+9*v).toFixed(1)}" stroke-linecap="round" opacity="${dim?.1:(.35+.65*v).toFixed(2)}"/>`;});
+ let nodes='';ws.forEach(w=>{const [x,y]=pos[w],used=M.freq.get(w)>0,isNew=last.includes(w),isF=m.focus===w,r=used?22+Math.min(12,M.freq.get(w)*2.5):19;
+  const fill=isF?'#1c2333':isNew?'#f0912b':used?'#2f6fe0':'#dfe4ec',tc=used||isF?'#fff':'#8b94a5';
+  nodes+=`<g class="nd" data-w="${esc(w)}"><circle cx="${x}" cy="${y}" r="${r}" fill="${fill}" stroke="#fff" stroke-width="3"/><text x="${x}" y="${y+5}" text-anchor="middle" font-size="${w.length>4?10.5:w.length>3?12:14}" font-weight="800" fill="${tc}" style="pointer-events:none">${esc(w)}</text></g>`;});
+ const empty=m.sents.length?'':`<text x="${cx}" y="${cy}" text-anchor="middle" font-size="17" fill="#8b94a5" font-weight="700">문장을 넣으면 선이 생겨요</text>`;
+ $('#myMap').innerHTML=lines+nodes+empty;
+ const used=ws.filter(w=>M.freq.get(w)>0);const fo=m.focus&&used.includes(m.focus)?m.focus:'';
+ if(!m.sents.length){$('#myRank').innerHTML='<div class="mymini">문장을 넣은 뒤 지도에서 낱말을 눌러 보세요.</div>';return;}
+ if(!fo){$('#myRank').innerHTML='<div class="mymini">지도에서 낱말 하나를 눌러 보세요.</div>';return;}
+ const rk=used.filter(w=>w!==fo).map(w=>[w,M.cos(fo,w)]).sort((a,b)=>b[1]-a[1]).slice(0,6);
+ $('#myRank').innerHTML=`<div style="font-weight:800;font-size:16px;margin:2px 0 6px">‘${esc(fo)}’${josa(fo,'과','와')} 가까운 낱말</div><div class="myrank">${rk.map(([w,v],i)=>{const sh=M.shared(fo,w);return `<div class="r"><b>${i+1}</b><span>${esc(w)}</span><div class="bar"><i style="width:${Math.round(v*100)}%"></i></div><b>${(Math.round(v*1000)/10).toFixed(1)}</b><div class="why">${sh.length?'함께 쓰인 낱말: '+sh.slice(0,4).map(esc).join(', '):'함께 쓰인 낱말이 없어요'}</div></div>`;}).join('')}</div>`;}
+function myAddWord(){const m=myS(),f=MYTHEMES[m.theme].frames[m.frame],l=f.s[m.act][0],i=$('#myIn');const w=(i?i.value:'').trim().replace(/\s+/g,' ');if(!w){toast('낱말을 써 주세요');return;}
+ const all=myWords();if(!all.includes(w)){if(myCustom(l).length>=3){toast('한 칸에 직접 쓴 낱말은 3개까지 넣을 수 있어요');return;}m.custom[l]=[...myCustom(l),w];}
+ m.fill[m.act]=w;m.typing=false;myNextAct(m,f);save();renderMy();}
+function myNextAct(m,f){const i=f.s.findIndex((x,k)=>!m.fill[k]);m.act=i<0?m.act:i;}
+function initMy(){
+ $('#myTabs').onclick=e=>{const b=e.target.closest('[data-th]');if(!b)return;const m=myS();if(b.dataset.th===m.theme)return;if(m.sents.length&&!confirm('주제를 바꾸면 만든 문장이 지워져요. 바꿀까요?'))return;S.my={theme:b.dataset.th,frame:0,fill:[],act:0,sents:[],focus:''};save();renderMy();};
+ $('#myFrames').onclick=e=>{const b=e.target.closest('[data-fr]');if(!b)return;const m=myS();m.frame=+b.dataset.fr;m.fill=[];m.act=0;save();renderMy();};
+ $('#myChoices').onkeydown=e=>{if(e.target.id==='myIn'&&e.key==='Enter')myAddWord();if(e.target.id==='myIn'&&e.key==='Escape'){myS().typing=false;renderMy();}};
+ $('#myStrip').onclick=e=>{const m1=myS();m1.typing=false;const b=e.target.closest('[data-sl]');if(!b)return;const m=myS();m.act=+b.dataset.sl;save();renderMy();};
+ $('#myChoices').onclick=e=>{const m0=myS(),f0=MYTHEMES[m0.theme].frames[m0.frame],l0=f0.s[m0.act][0];
+  const rm=e.target.closest('[data-rm]');if(rm){m0.custom[l0]=myCustom(l0).filter(x=>x!==rm.dataset.rm);m0.sents=m0.sents.filter(st=>!st.ws.includes(rm.dataset.rm));m0.fill=m0.fill.map(x=>x===rm.dataset.rm?undefined:x);save();renderMy();return;}
+  if(e.target.id==='myAdd'){m0.typing=true;renderMy();return;}
+  if(e.target.id==='myInNo'){m0.typing=false;renderMy();return;}
+  if(e.target.id==='myInOk'){myAddWord();return;}
+  const b=e.target.closest('[data-ch]');if(!b)return;const m=myS(),f=MYTHEMES[m.theme].frames[m.frame];m.fill[m.act]=b.dataset.ch;myNextAct(m,f);save();renderMy();};
+ $('#myPut').onclick=()=>{const m=myS(),f=MYTHEMES[m.theme].frames[m.frame];if(!f.s.every((x,i)=>m.fill[i]))return;m.sents.push({text:myText(f,m.fill),ws:[...(f.fx||[]),...f.s.map((x,i)=>m.fill[i])]});m.fill=[];m.act=0;save();renderMy();toast('문장을 넣었어요. 지도를 살펴보세요!');};
+ $('#mySents').onclick=e=>{const b=e.target.closest('[data-del]');if(!b)return;const m=myS();m.sents.splice(+b.dataset.del,1);save();renderMy();};
+ $('#myDemo').onclick=()=>{const m=myS(),th=MYTHEMES[m.theme];if(m.sents.length&&!confirm('지금 만든 문장을 지우고 예시 문장을 넣을까요?'))return;m.sents=th.demo.map(([fi,ix])=>{const f=th.frames[fi],fill=ix.map((k,i)=>f.s[i][1][k]);return {text:myText(f,fill),ws:[...(f.fx||[]),...fill]};});m.fill=[];m.act=0;m.focus='';save();renderMy();};
+ $('#myClear').onclick=()=>{const m=myS();if(m.sents.length&&!confirm('만든 문장을 모두 지울까요?'))return;m.sents=[];m.fill=[];m.act=0;m.focus='';save();renderMy();};
+ $('#myMap').onclick=e=>{const g=e.target.closest('.nd');if(!g)return;const m=myS(),w=g.dataset.w;m.focus=m.focus===w?'':w;save();renderMy();};
+}
+initMy();if(S.tab==='3')requestAnimationFrame(renderMy);
+</script>
+<footer class="copyright" style="text-align:center;font-size:11px;line-height:1.4;color:#8a8f98;padding:2px 12px 6px;margin:0;opacity:.85;font-family:inherit;font-weight:400;letter-spacing:0;background:none;border:0">© 2026 백지쌤. All rights reserved.</footer>
 </body>
 </html>

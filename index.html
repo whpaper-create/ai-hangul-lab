@@ -779,6 +779,8 @@ body #intro .game-tile{aspect-ratio:2.7/1!important}
 #cmdBlock .cmd-hint{position:absolute;left:0;right:0;bottom:calc(100% + 4px);z-index:6;margin:0;box-shadow:0 10px 26px #2a1a0e55;border-style:solid;background:#fffaf0!important}
 #hintBtn.hint-btn,#hintBtn.hint-btn:hover,#hintBtn.hint-btn:focus,#hintBtn.hint-btn:active{background:#fff8e6!important;color:#6b4a1c!important;border-color:#c9a25a!important}
 #hintBtn.hint-btn[aria-expanded="true"]{background:#6b4a1c!important;color:#fff8e6!important;border-color:#6b4a1c!important}
+footer.copyright{text-align:center;font-size:11px;line-height:1.4;color:#8a8f98!important;padding:2px 12px 6px;margin:0;opacity:.85;font-family:var(--body-font,sans-serif)}
+@media (orientation:portrait) and (max-width:900px){#p0 .board{max-width:min(520px,100%,calc((100svh - 660px) * var(--n,6) / var(--rows,5)))!important}}
 </style></head><body>
 <header class="header"><div class="headinner"><div class="brand"><h1><b>AI</b> 우리말 해석 연구소</h1></div><div class="headactions"><button id="showIntro" class="mini hidden">첫 화면</button><button id="save" class="mini">결과 저장</button><button id="reset" class="mini">다시 하기</button></div></div></header>
 <main class="main">
@@ -852,6 +854,7 @@ body #intro .game-tile{aspect-ratio:2.7/1!important}
 <section id="journal" class="wrapup hidden"><div id="reward" class="reward hidden"><div class="medal" aria-hidden="true"></div><h3>AI 루미 개발자</h3><p id="rewardText"></p><button class="primary mini" id="certificate">인증서 보기</button></div><h3>오늘의 발견</h3><label for="reflection">어떤 표현을 컴퓨터가 처리하기 어려웠나요?</label><textarea id="reflection" placeholder="발견한 점을 적어 보세요."></textarea><p id="storageStatus" class="muted" aria-live="polite">완료한 미션과 탐구 기록은 이 브라우저에 저장돼요.</p><button id="finish">기록 파일 내려받기</button></section>
 </main><div class="toast hidden" id="toast" role="status"></div>
 <div id="certView" class="cert-overlay hidden" role="dialog" aria-modal="true" aria-labelledby="certTitle"><div class="cert-paper"><div class="cert-lumi" aria-hidden="true"></div><p class="cert-kicker">AI 우리말 해석 연구소</p><h2 id="certTitle">AI 루미 개발자 인증서</h2><label class="cert-name">이름 <input id="certName" autocomplete="off" placeholder="이름을 쓰세요"></label><p id="certBody"></p><h4>오늘의 발견</h4><p id="certFind"></p><p class="cert-foot">교육용 규칙 기반 자연어 처리 모형</p><div class="cert-actions"><button type="button" class="primary" id="certPrint">인쇄 / PDF로 저장</button><button type="button" id="certClose">닫기</button></div></div></div>
+<footer class="copyright">© 2026 백지쌤. All rights reserved.</footer>
 <script>
 'use strict';const $=id=>document.getElementById(id),$$=s=>[...document.querySelectorAll(s)],esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));const norm=s=>s.trim().replace(/\s+/g,' ').replace(/[.!?。！]+$/,'');const status=(id,msg,type='')=>{$(id).textContent=msg;$(id).className='status '+type};let robotHistory=[],infoHistory=[],timer;
 function toast(s){
